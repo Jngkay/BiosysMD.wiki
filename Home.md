@@ -9,5 +9,6 @@ etetete
 etetetetetetet
 dgdfgdgfdfd
 
-![Client](https://github.com/Jngkay/BiosysMD/blob/main/img/client.png).
+<img src="https://github.com/Jngkay/BiosysMD/blob/main/img/client.png" width="100">
+
 
